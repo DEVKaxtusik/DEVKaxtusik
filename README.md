@@ -1,52 +1,47 @@
 <div align="center">
 
-# @kaxtusik
-[![Discord Presence](https://lanyard.cnrad.dev/api/549599621056561152?borderRadius=10)](https://discord.com/users/549599621056561152)
+<h3>👋 hey, i'm kaxtusik</h3>
+<sub>Backend Developer · Rust & Discord Client Modding</sub>
+<br/><br/>
 
-# Visits
-
-![Profile Views](https://count.getloli.com/@kaxtusikcounter?name=kaxtusikcounter&theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
-
-# 👋 Hey, I'm Kaxtusik
-
-### Backend Developer | Minecraft Plugins Enthusiast
+<a href="https://discord.com/users/549599621056561152"><img src="https://lanyard.cnrad.dev/api/549599621056561152?borderRadius=10" alt="Discord Presence" /></a>
 
 </div>
 
----
-
 ## 🚀 About Me
 
-I'm a passionate backend developer with a strong focus on Minecraft plugin creation and server-side automation. Most of my experience is in Java, building custom plugins for PaperMC and Spigot. I love optimizing gameplay mechanics, and making community-driven server projects come to life. Currently, I'm exploring advanced frameworks and enjoying the challenge of scalable system design.
+I started out making Minecraft plugins in Java, but these days it's mostly Rust. Right now I'm working on Anixide (my anime player) and messing around with Discord's new client on the side. Also slowly getting into cybersec.
 
-```typescript
-export const kaxtusik = {
+```rust
+pub const KAXTUSIK: Dev = Dev {
     role: "Backend Developer",
-    languages: [Language.Polish, Language.English, Language.German],
-    currentFocus: ["TypeScript", "Web Development", "Server Architecture"],
-    learning: ["Spring Boot", "Software testing"],
-    funFact: "I debug better at night ☕",
-    favAnime: "Oshi No Ko"
+    languages: &[Language::Polish, Language::English, Language::German],
+    current_focus: &["Rust", "Discord Client Modding"],
+    learning: &["Penetration Testing", "Web App Security", "Binary Exploitation"],
 };
 ```
 
+## 🔧 Currently Building
+
+**Anixide**: a native anime player written in Rust, with AniList sync and watch parties.
+
 ## 🛠️ Tech Stack
 
-**Backend & Languages**
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+<sub><b>LANGUAGES</b></sub><br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,ts,java,php,js&theme=dark" alt="Languages" /></a>
 
-**Web Technologies**
+<sub><b>WEB</b></sub><br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,react,angular,astro&theme=dark" alt="Web" /></a>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-563d7c?&style=flat&logo=css&logoColor=white)
+<sub><b>DATABASES</b></sub><br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" alt="Databases" /></a>
 
-**Databases**
+<sub><b>PLATFORMS & TOOLS</b></sub><br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=windows,linux,apple,docker,discord&theme=dark" alt="Platforms and tools" /></a>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+</div>
 
 ## 📊 GitHub Stats
 
@@ -55,5 +50,10 @@ export const kaxtusik = {
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DEVKaxtusik&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DEVKaxtusik&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)
+
+<br/>
+
+<sub>visitors</sub><br/>
+<img src="https://count.getloli.com/@kaxtusikcounter?name=kaxtusikcounter&theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Views" />
 
 </div>
